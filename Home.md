@@ -4,9 +4,9 @@ Samau is a golfing language inspired by [Burlesque](http://mroman.ch/burlesque),
 
 ## Types
 There are 6 data types in Samau: [[Integer]], [[Float]], [[Char]], [[String]], [[List]] and [[Operator]].
-
-Integers, Floats, Chars and Operators are sometimes called atoms.
 <!--
+Integers, Floats, Chars and Operators are sometimes called atoms.
+
 In Samau, the negative sign is `_` instead of `-`. Every character in the CP737 code page other than digits, spaces, `"`, `'`, `[`, `]`, and `` ` `` is an operator. `` `x`` is a syntax sugar for `[x]`.
 -->
 
@@ -24,7 +24,7 @@ In the REPL, it won't read any input, and the initial stack is empty.
 ## Examples:
 ### Hello World
 
-    "Hello, world!"
+    "Hello, World!"
 
 ### Quine
 
