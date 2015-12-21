@@ -30,9 +30,5 @@ In the REPL, it won't read any input, and the initial stack is empty.
 
     [;:];:
 
-### Factorial
-
-    \`*g
-
 ### Cat
 An empty program is a cat program.
