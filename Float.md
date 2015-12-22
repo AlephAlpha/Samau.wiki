@@ -4,21 +4,21 @@ Float is the type of floating-point numbers, corresponding to [`Double`](http://
 
 The negative sign is a leading `_`.
 
-The decimal mark is `.`.
+In the output, a space is add after a Float in order to separate it from another number.
 
 ## Examples
 
 A floating-point number:
 ```
 :-) 3.14
-3.14
+3.14 
 ```
 
 A negative floating-point number:
 
 ```
 :-) _3.14
-_3.14
+_3.14 
 ```
 
 `0`s before or after the decimal mark can be omitted:
