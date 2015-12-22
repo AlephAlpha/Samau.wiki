@@ -22,23 +22,29 @@ The following escape characters are allowed:
 | \' | U+0027 | single quote    |
 | \\\ | U+005C | backslash      |
 
+When the output of a program is a string, it's printed without the double quotes.
+
 ## Examples
 
 A string:
 ```
-"Hello, World!"
+:-) "Hello, World!"
+Hello, World!
 ```
 
 An empty string:
 
 ```
-""
+:-) ""
+
 ```
 
 A string with escape:
 
 ```
-"abc\ndef"
+:-) "abc\ndef"
+abc
+def
 ```
 
 ## See also
