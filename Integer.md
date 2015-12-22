@@ -30,4 +30,4 @@ A very large integer:
 * [[String]]
 * [[List]]
 * [[Operator]]
-* [[░]]
+* [[░|B0]]
