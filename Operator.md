@@ -10,14 +10,14 @@ Every character in the CP737 code page is an operator, except digits, spaces, `"
 
 ```
 :-) 2 2+
-4
+4 
 ```
 
 `m` is an operator to pop a list `l` and a quoted function `f` and push `map f l`:
 
 ```
 :-) [1 2 3][1+]m
-2 3 4
+2 3 4 
 ```
 
 A quoted operator:
