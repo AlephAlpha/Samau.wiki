@@ -11,21 +11,21 @@ In the output, a space is add after an integer in order to separate it from anot
 An integer:
 ```
 :-) 123
-123
+123 
 ```
 
 A negative integer:
 
 ```
 :-) _123
-_123
+_123 
 ```
 
 A very large integer:
 
 ```
 :-) 808017424794512875886459904961710757005754368000000000
-808017424794512875886459904961710757005754368000000000
+808017424794512875886459904961710757005754368000000000 
 ```
 
 ## See also
