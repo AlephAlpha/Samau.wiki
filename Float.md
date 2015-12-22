@@ -10,12 +10,14 @@ The decimal mark is `.`.
 
 A floating-point number:
 ```
+:-) 3.14
 3.14
 ```
 
 A negative floating-point number:
 
 ```
+:-) _3.14
 _3.14
 ```
 
