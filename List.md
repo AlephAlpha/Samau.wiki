@@ -1,4 +1,4 @@
-# Operator
+# List
 
 List is the type of lists of values of any type, including lists itself. 
 
