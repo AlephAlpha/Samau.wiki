@@ -1,6 +1,6 @@
 # List
 
-List is the type of lists of values of any type, including lists itself. 
+List is the type of lists of values of any type, including List itself. 
 
 It is also the type of quoted functions. `[1 2 3]` is a list of three integers: `1`, `2`, `3`; it is also a quoted function that pushes three integers onto the stack when executed.
 
