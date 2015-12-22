@@ -24,11 +24,15 @@ In the REPL, it won't read any input, and the initial stack is empty.
 ## Examples:
 ### Hello World
 
-    "Hello, World!"
+```
+"Hello, World!"
+```
 
 ### Quine
 
-    [;:];:
+```
+[;:];:
+```
 
 ### Cat
 An empty program is a cat program.
