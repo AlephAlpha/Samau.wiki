@@ -6,6 +6,22 @@ Though the default character encoding of Samau codes is CP737, Unicode is used w
 
 Char literals are written with a single quote.
 
+The following escape characters are allowed:
+
+| Escape | Unicode | Character  |
+|----|--------|-----------------|
+| \0 | U+0000 | null character  |
+| \a | U+0007 | alert           |
+| \b | U+0008 | backspace       |
+| \f | U+000C | form feed       |
+| \n | U+000A | newline         |
+| \r | U+000D | carriage return |
+| \t | U+0009 | horizontal tab  |
+| \v | U+000B | vertical tab    |
+| \" | U+0022 | double quote    |
+| \' | U+0027 | single quote    |
+| \\\ | U+005C | backslash      |
+
 ## Examples
 
 A character:
