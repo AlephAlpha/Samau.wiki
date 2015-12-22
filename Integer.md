@@ -4,6 +4,8 @@ Integer is the type of arbitrary-precision integers, corresponding to [`Integer`
 
 The negative sign is a leading `_`.
 
+In the output, a space is add after an integer in order to separate it from another number.
+
 ## Examples
 
 An integer:
