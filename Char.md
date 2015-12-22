@@ -19,6 +19,12 @@ Another character:
 'α
 ```
 
+A Char with escape:
+
+```
+'\n
+```
+
 ## See also
 
 * [[Integer]]
