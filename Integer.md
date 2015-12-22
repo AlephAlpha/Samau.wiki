@@ -2,7 +2,7 @@
 
 Integer is the type of arbitrary-precision integers, corresponding to [`Integer`](http://hackage.haskell.org/package/base-4.8.1.0/docs/Prelude.html#t:Integer) in Haskell. 
 
-The negative sign is a leading `_` symbol, with no space between the sign and the digits.
+The negative sign is a leading `_`.
 
 ## Examples
 
