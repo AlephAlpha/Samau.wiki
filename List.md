@@ -26,7 +26,7 @@ Another list:
 1 1.0 'a"bc"[1 2 [3 ]]+[1 ]
 ```
 
-The `[1+]` in the following example is used as a quoted function:
+Lists are also quoted functions:
 
 ```
 :-) [1 2 3][1+]m
