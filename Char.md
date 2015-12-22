@@ -22,23 +22,29 @@ The following escape characters are allowed:
 | \' | U+0027 | single quote    |
 | \\\ | U+005C | backslash      |
 
+When the output of a program is a string, it's printed without the single quote.
+
 ## Examples
 
 A character:
 ```
-'1
+:-) '1
+1
 ```
 
 Another character:
 
 ```
-'α
+:-) 'α
+α
 ```
 
 A Char with escape:
 
 ```
-'\n
+:-) '\n
+
+
 ```
 
 ## See also
