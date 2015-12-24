@@ -21,10 +21,16 @@
 | [[3F]]     | `?`      | if          |
 | [[40]]     | `@`      | roll        |
 | [[41]]     | `A`      | Answer to the Ultimate Question of Life, The Universe, and Everything |
+| [[42]]     | `B`      | from base   |
+| [[44]]     | `D`      | to base     |
 | [[45]]     | `E`      | the constant e |
+| [[46]]     | `F`      | fold list   |
+| [[47]]     | `G`      | fold1 list  |
 | [[4E]]     | `N`      | infinite list of natural numbers |
 | [[4F]]     | `O`      | pi          |
 | [[50]]     | `P`      | infinite list of primes |
+| [[57]]     | `W`      | while list; nest list |
+| [[59]]     | `Y`      | fixed point list |
 | [[5C]]     | `\`      | uncons; range from 1 to n |
 | [[5E]]     | `^`      | power       |
 | [[5F]]     | `_`      | negative    |
@@ -77,6 +83,7 @@
 | [[C7]]     | `╟`      | position    |
 | [[C8]]     | `╚`      | concat      |
 | [[C9]]     | `╔`      | inits       |
+| [[CB]]     | `╦`      | rotate; bit shift |
 | [[CC]]     | `╠`      | permutations |
 | [[CD]]     | `═`      | equal       |
 | [[CF]]     | `╧`      | cycle; repeat |
@@ -87,9 +94,16 @@
 | [[DC]]     | `▄`      | to List     |
 | [[DD]]     | `▌`      | read a number |
 | [[DE]]     | `▐`      | read a list of numbers |
+| [[EA]]     | `Ά`      | bit and; intersection |
+| [[EB]]     | `Έ`      | bit or; union |
+| [[EC]]     | `Ή`      | bit xor; symmetric difference |
+| [[ED]]     | `Ί`      | bit not; complement |
 | [[F1]]     | `±`      | sign        |
 | [[F2]]     | `≥`      | >=          |
 | [[F3]]     | `≤`      | <=          |
 | [[F6]]     | `÷`      | divide, return an Integer |
+| [[F9]]     | `∙`      | discrete convolve; xor multiplication |
+| [[FA]]     | `·`      | dot product |
 | [[FB]]     | `√`      | sqrt        |
+| [[FC]]     | `ⁿ`      | discrete convolve power; xor power |
 | [[FD]]     | `²`      | is square   |
